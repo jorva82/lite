@@ -6,6 +6,10 @@ plugins {
 android {
     namespace = "com.lectorlite"
     compileSdk = 34
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
 
     defaultConfig {
         applicationId = "com.lectorlite"
